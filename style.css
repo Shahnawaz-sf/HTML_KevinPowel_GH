@@ -40,3 +40,10 @@ footer {
     background-color: navy;
     text-align: center;
 }
+
+More padding examples:
+p {
+padding: 30px 60px 90px 120px; (This is a shorthand) padding would be applied - Top - Right - Bottom - Left
+background-color:orangered;    
+    
+}
